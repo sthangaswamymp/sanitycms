@@ -1,4 +1,4 @@
-> This plugin supports **Sanity Studio v5** and **Sanity Studio v6**.
+> This plugin supports **Sanity Studio v6** and **Sanity Studio v7**.
 
 ![MotionPoint Sanity plugin](https://bytebucket.org/MotionPoint/motionpoint-sanity-plugin/raw/02675975a7b8e63e11d2c8fe5bafdbc61e5423db/motionpoint-sanity.gif)
 
@@ -101,7 +101,7 @@ If you have concerns about this being exposed to authenticated users of your stu
 3. Get the MotionPoint tab on your desired document type using the [desk structure](https://www.sanity.io/docs/structure-builder-introduction). Here's an example:
 
 ```javascript
-import {DefaultDocumentNodeResolver} from 'sanity/desk'
+import {DefaultDocumentNodeResolver} from 'sanity/structure'
 //...your other desk structure imports...
 import {TranslationsTab, defaultDocumentLevelConfig} from 'sanity-plugin-motionpoint'
 

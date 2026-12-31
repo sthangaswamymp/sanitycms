@@ -4,7 +4,7 @@ export default defineConfig({
   dist: 'dist',
   tsconfig: 'tsconfig.dist.json',
 
-  extract: {
+  tsdoc: {
     rules: {
       'ae-forgotten-export': 'off',
       'ae-incompatible-release-tags': 'off',
